@@ -1,150 +1,71 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151915,100:D8774D&height=180&section=header&text=LUIS%20FELLYPE&fontSize=42&fontColor=F3EFE7&fontAlignY=38&desc=Desenvolvedor%20Full-stack%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Go&descAlignY=58&descSize=16&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:151915,100:D8774D&height=180&section=header&text=LUIS%20BOTELHO&fontSize=42&fontColor=F3EFE7&fontAlignY=38&desc=Desenvolvimento%20Full-stack%20%E2%80%A2%20Backend%20%E2%80%A2%20Engenharia%20de%20Software&descAlignY=58&descSize=15" alt="Luis Botelho — Desenvolvimento Full-stack, Backend e Engenharia de Software"/>
 </div>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&pause=1200&color=D8774D&center=true&vCenter=true&width=700&lines=React+%C2%B7+TypeScript+%C2%B7+Next.js;Node.js+%C2%B7+Go+%C2%B7+PostgreSQL;Escrevo+sobre+Go%2C+TDD+e+arquitetura;Caminhos+de+Mambucaba+%E2%80%94+em+produ%C3%A7%C3%A3o;Projetos+de+f%C3%A9rias+(tudo+pausado)"/>
-</p>
+# Oi, eu sou Luis Botelho 👋
 
-<p align="center">
-<a href="https://luis-botelho.tech">
-<img src="https://img.shields.io/badge/Portf%C3%B3lio-151915?style=for-the-badge&logo=vercel&logoColor=D8774D"/>
-</a>
-<a href="https://luis-botelho.tech/projetos">
-<img src="https://img.shields.io/badge/Projetos-151915?style=for-the-badge&logo=react&logoColor=D8774D"/>
-</a>
-<a href="https://luis-botelho.tech/#artigos">
-<img src="https://img.shields.io/badge/Artigos-151915?style=for-the-badge&logo=rss&logoColor=D8774D"/>
-</a>
-<a href="https://linkedin.com/in/luis-botelho">
-<img src="https://img.shields.io/badge/LinkedIn-151915?style=for-the-badge&logo=linkedin&logoColor=D8774D"/>
-</a>
-<a href="mailto:luisfellypebotelho@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-151915?style=for-the-badge&logo=gmail&logoColor=D8774D"/>
-</a>
-</p>
+**Desenvolvedor full-stack com foco em backend e engenharia de software.**  
+Angra dos Reis, RJ · Brasil | Português nativo · Inglês avançado
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=luis-botelho&style=for-the-badge&color=D8774D&label=VISITAS+NO+PERFIL"/>
-</p>
+[Portfólio](https://luis-botelho.tech) · [Projetos](https://luis-botelho.tech/projetos) · [LinkedIn](https://linkedin.com/in/luis-botelho) · [Dev.to](https://dev.to/luisbotelho) · [Medium](https://medium.com/@luisfellypebotelho)
 
-<br/>
+Construo produtos digitais a partir de problemas reais, da modelagem do domínio à implementação e à entrega. Minha experiência passa por desenvolvimento front-end, suporte de TI, operações, vendas B2B, compras e licitações.
 
-<h2 align="center">👨‍💻 Sobre mim</h2>
+Estudo Engenharia de Software na Estácio e aprofundo minha prática em backend, dados e qualidade de software, com uma direção de evolução para **AI Engineering**.
 
-<div align="center">
+Uso desenvolvimento assistido por IA para especificar, pesquisar e implementar com mais velocidade. A revisão, os testes, a análise de falhas e a responsabilidade pela decisão técnica continuam fazendo parte do meu trabalho.
 
-TypeScript no dia a dia, Go quando o problema pede concorrência, Postgres para guardar tudo.  
-Prefiro código que dá para ler depois e regra de negócio que dá para auditar.
+## Software aplicado a problemas reais
 
-</div>
+Três experiências que conectam engenharia, produto e operação.
 
-```ts
-const luis = {
-  stack: ["TypeScript", "React", "Next.js", "Node.js", "Go", "PostgreSQL"],
-  curte: [
-    "arquitetura em camadas e transação explícita",
-    "Postgres com RLS no Supabase",
-    "regras de negócio que dá para auditar",
-    "interface que funciona só com teclado",
-    "Sass ou CSS puro",
-  ],
-  nãoCurte: ["Tailwind (mas o Caminhos usa, e a vida segue)"],
-  emProdução: "Caminhos de Mambucaba",
-  escrevoSobre: ["Go", "TDD", "decisões de arquitetura"],
-  status: "férias de projetos 🏖",
-};
-```
+| Projeto | Problema e contribuição | Estado |
+| :--- | :--- | :--- |
+| **M&V Pisos** | Assumi a evolução de uma loja virtual de pisos a partir de um protótipo anterior. Desenvolvimento de catálogo, jornada de compra, administração e integração da operação comercial. | Projeto empresarial privado · Em desenvolvimento · Lançamento previsto para jan/2027 |
+| **na-rota** | Desenvolvimento de um sistema de logística para organizar a separação, o acompanhamento de entregas e os comprovantes, alinhado ao fluxo operacional da empresa. | Projeto empresarial privado · Em homologação · Lançamento previsto para jan/2027 |
+| **[Caminhos de Mambucaba](https://github.com/luis-botelho/instituto-platform)** | Plataforma territorial de turismo e iniciativas comunitárias. Contribuí com a separação das jornadas de turismo e conteúdo cívico, preservando a navegação existente. | MVP publicado anteriormente · [PR #74](https://github.com/luis-botelho/instituto-platform/pull/74) |
 
-<p align="center">
-👉 <b>Cases completos, projetos e artigos estão no <a href="https://luis-botelho.tech">luis-botelho.tech</a></b>
-</p>
+Os projetos empresariais têm código privado. O cronograma acima é uma previsão; homologação e publicação ainda precisam ser concluídas.
 
-<br/>
+## Projetos públicos selecionados
 
-<h2 align="center">🏖 Agora</h2>
+| Projeto | O que demonstra |
+| :--- | :--- |
+| [Open Megazord](https://github.com/luis-botelho/open-megazord) | Ferramentas de desenvolvimento assistido por IA: catálogo de extensões, perfis compatíveis, instalador em modo seguro. A evolução multiagente está em desenvolvimento. |
+| [Goomer Menu API](https://github.com/luis-botelho/goomer-backend) | API REST de cardápio, promoções com regras temporais, SQL, PostgreSQL, Fastify e testes. MVP local. |
+| [Mini Kanban Veritas](https://github.com/luis-botelho/desafio-fullstack-veritas) | Desafio técnico com API Go/Chi e React/TypeScript, testes e alternativa ao arrastar usando teclado. MVP concluído. |
+| [SafeAnchor](https://github.com/luis-botelho/safeanchor-monorepo) | Gestão de embarcações, manutenção, documentos e checklists. MVP demonstrável; não implica adoção comercial. |
+| [New Horizon](https://github.com/luis-botelho/new-horizon) | Licitações traduzidas em fluxos digitais, com revisão de dados de PDFs e exportação local. MVP demonstrável, sem integração ativa com PNCP. |
 
-<div align="center">
+## Laboratórios e pesquisa aplicada
 
-**Férias de projetos.** Todos os repositórios estão pausados e estáveis, sem desenvolvimento ativo por enquanto. 😎
+- [Ragnarock](https://github.com/luis-botelho/ragnarock): ingestão de documentos em Python para licitações. Scanner inicial; extração avançada, vetores e RAG estão no roadmap.
+- [Vending Machine](https://github.com/luis-botelho/vending-machine): cockpit comercial multi-tenant, Supabase Auth, RLS e pipeline de leads. Agente autônomo e outbound ainda não ativos.
+- [Web3 Shield](https://github.com/luis-botelho/web3-shield): laboratório de ingestão, análise de risco e API em Go, Python, Node.js e PostgreSQL.
+- [Itera](https://github.com/luis-botelho/itera): motor determinístico de recomendações com regras auditáveis, execução local no navegador e sem IA no MVP.
 
-</div>
+## Tecnologias e práticas
 
-<br/>
+- **Backend:** TypeScript, Node.js (NestJS, Fastify, Express), Go e Python em evolução.
+- **Dados:** SQL, PostgreSQL, Prisma e Supabase.
+- **Frontend:** React, Next.js e SCSS/CSS.
+- **Qualidade e entrega:** Git, GitHub Actions, Docker, Vitest, Jest e Playwright.
+- **Pesquisa em andamento:** LLMs, RAG, agentes de desenvolvimento e recuperação de contexto.
 
-<h2 align="center">🧭 Stack</h2>
+Valorizo código legível, regras de negócio explícitas, documentação que permite retomar o trabalho e testes que ajudam a encontrar problemas antes da entrega.
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,go,html,css,sass,postgres,mysql,prisma,supabase,docker,git,github,vercel&theme=dark"/>
-</p>
+## Agora
+
+Estou construindo soluções empresariais, mantendo meus estudos e evoluindo minhas ferramentas de engenharia. Compartilho aprendizados sobre arquitetura, concorrência em Go e TDD no [Dev.to](https://dev.to/luisbotelho) e no [Medium](https://medium.com/@luisfellypebotelho).
+
+---
+
+### English
+
+I'm a backend-focused full-stack developer and software engineering student from Angra dos Reis, Brazil. I build business-oriented software with TypeScript, Node.js, Go, Python and PostgreSQL, combining domain modeling, automated tests, documentation and AI-assisted development. My current direction is AI engineering. Two employer projects, M&V Pisos and na-rota, are in development and homologation, with a planned January 2027 release. Their source code remains private.
+
+Explore public case studies at [luis-botelho.tech](https://luis-botelho.tech).
 
 <div align="center">
-
-Também uso **Fastify, Express, Vitest, Leaflet, n8n** e APIs REST.
-
-</div>
-
-<br/>
-
-<h2 align="center">🌊 Projetos em destaque</h2>
-
-<div align="center">
-
-| ⚓ Caminhos de Mambucaba | 🍽 Goomer Menu API | 🗂 Mini Kanban Veritas | 🛟 SafeAnchor | 🧭 Itera |
-| :---: | :---: | :---: | :---: | :---: |
-| Plataforma territorial. **Em produção** | API REST de cardápio com promoções por horário. MVP concluído | Kanban full-stack. MVP concluído | Gestão de embarcações e manutenções. MVP concluído, demo publicada | Companion web de MMORPG com regras auditáveis. MVP concluído |
-| `Next.js 16` `React 19` `TypeScript` `Supabase` | `TypeScript` `Fastify` `PostgreSQL 16` `Docker` | `Go` `Chi` `React` `TypeScript` `Docker` | `React 19` `Vite` `Node.js` `Express 5` | `React 19` `TypeScript` `Vite` `Sass` |
-| [case](https://luis-botelho.tech/projetos/caminhos-de-mambucaba) · [site](https://caminhosdemambucaba.live) · [código](https://github.com/luis-botelho/instituto-platform) | [case](https://luis-botelho.tech/projetos/goomer-menu-api) · [código](https://github.com/luis-botelho/goomer-backend) | [case](https://luis-botelho.tech/projetos/mini-kanban-veritas) · [código](https://github.com/luis-botelho/desafio-fullstack-veritas) | [case](https://luis-botelho.tech/projetos/safeanchor) · [código](https://github.com/luis-botelho/safeanchor-monorepo) | [case](https://luis-botelho.tech/projetos/itera) · [código](https://github.com/luis-botelho/itera) |
-
-</div>
-
-<p align="center">
-<sub><a href="https://luis-botelho.tech/projetos">Ver todos os projetos no portfólio</a> · Estudos: <a href="https://github.com/luis-botelho/liahona">Liahona (LIA)</a> e LIA Operating System, ambos pausados.</sub>
-</p>
-
-<br/>
-
-<br/>
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=luis-botelho&show_icons=true&theme=tokyonight&hide_border=true&bg_color=151915&title_color=D8774D&icon_color=7E9A75"/>
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luis-botelho&layout=compact&theme=tokyonight&hide_border=true&bg_color=151915&title_color=D8774D"/>
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=luis-botelho&theme=tokyonight&hide_border=true&background=151915&ring=D8774D&fire=D8774D"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=luis-botelho&theme=tokyo-night&bg_color=151915&color=D8774D&line=D8774D&point=F3EFE7&hide_border=true"/>
-</p>
-
-<br/>
-
-<h2 align="center">🧠 Filosofia</h2>
-
-<div align="center">
-
-> *"We don't build features.*  
-> *We build products."*
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Valeu pela visita! 👋
-
-Se você curte produto, arquitetura de software ou só conversar sobre tecnologia, bora conectar.  
-Tudo o que eu fiz está em **[luis-botelho.tech](https://luis-botelho.tech)**.
-
-<sub>English: Full-stack developer from Angra dos Reis, Brazil. TypeScript, React, Next.js, Node.js, Go and PostgreSQL. One production territorial platform, four finished MVPs, all projects currently paused. Portfolio at <a href="https://luis-botelho.tech">luis-botelho.tech</a>.</sub>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151915,100:D8774D&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:151915,100:D8774D&height=100&section=footer" alt=""/>
 </div>
